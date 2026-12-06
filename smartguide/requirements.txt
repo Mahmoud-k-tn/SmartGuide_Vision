@@ -1,0 +1,13 @@
+# SmartGuide Pi -- Python dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# These packages support: WebSocket server, obstacle tracking (YOLOv8 TFLite),
+# monument detection (NCNN), and camera frame acquisition.
+
+websockets>=11.0
+numpy>=1.24
+opencv-python>=4.8
+tflite-runtime>=2.13
+ncnn>=1.0.20240410
